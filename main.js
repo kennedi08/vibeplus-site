@@ -3,7 +3,7 @@
 //  Use the full link from the form's Send > link button, like:
 //  https://docs.google.com/forms/d/e/XXXXXXXX/viewform
 // ============================================================
-const WAITLIST_URL = "PASTE_YOUR_GOOGLE_FORM_LINK_HERE";
+const WAITLIST_URL = "https://docs.google.com/forms/d/e/1FAIpQLScp1Dz113lspDtPVITI_bJBFZ-HIb-dq_JuNxpv_rREiGB0KQ/viewform?usp=header";
 
 (function () {
   const ready = WAITLIST_URL.startsWith("http");
